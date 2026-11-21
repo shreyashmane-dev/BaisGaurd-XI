@@ -8,3 +8,4 @@
 - Refined repository metadata. (2026-09-07 23:51:15.231243)
 - Added maintenance update. (2026-11-05 13:51:32.235408)
 - Added maintenance update. (2026-11-20 14:45:19.282668)
+- Minor documentation improvements. (2026-11-21 14:01:38.402089)
